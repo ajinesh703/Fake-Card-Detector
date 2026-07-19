@@ -1,0 +1,10 @@
+venv/
+__pycache__/
+*.pyc
+.env
+*.log
+uploads/*
+!uploads/.gitkeep
+ml/saved_model/*
+!ml/saved_model/.gitkeep
+ml/dataset/
